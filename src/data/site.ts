@@ -11,12 +11,12 @@
 export const site = {
   /** Public URL once deployed, without a trailing slash, e.g. 'https://shailendramalviya.vercel.app'.
    *  Used for canonical + social-preview (LinkedIn / WhatsApp / X) URLs. */
-  url: '',
+  url: 'https://shailendra-malviya.vercel.app',
 }
 
 export const links = {
   /** e.g. 'yourname@gmail.com' */
-  email: '',
+  email: 'shailendramalviya159@gmail.com',
   /** Optional, e.g. '+91 98765 43210' */
   phone: '',
   /** e.g. 'https://www.linkedin.com/in/your-handle' */
