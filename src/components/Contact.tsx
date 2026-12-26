@@ -36,15 +36,18 @@ export function Contact() {
             {links.email ? (
               <>
                 <p className="font-mono text-xs tracking-[0.16em] text-subtle uppercase">Drop me a line</p>
-                <a
-                  href={`mailto:${links.email}`}
-                  className="group mt-4 inline-flex max-w-full items-center gap-3 text-[clamp(1.35rem,3.4vw,2.25rem)] font-semibold tracking-tight break-all"
-                >
-                  <span className="bg-linear-to-r from-accent to-accent bg-[length:0%_2px] bg-bottom-left bg-no-repeat pb-1 transition-[background-size] duration-500 group-hover:bg-[length:100%_2px]">
-                    {links.email}
-                  </span>
-                  <LuArrowUpRight className="size-6 shrink-0 text-accent transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
-                </a>
+                {/* Sized from the card width (the address is about 16em wide) so it stays on one line. */}
+                <div className="@container mt-4">
+                  <a
+                    href={`mailto:${links.email}`}
+                    className="group inline-flex max-w-full items-center gap-3 text-[clamp(0.875rem,calc((100cqw-2.5rem)/16),2rem)] font-semibold tracking-tight break-all"
+                  >
+                    <span className="bg-linear-to-r from-accent to-accent bg-[length:0%_2px] bg-bottom-left bg-no-repeat pb-1 transition-[background-size] duration-500 group-hover:bg-[length:100%_2px]">
+                      {links.email}
+                    </span>
+                    <LuArrowUpRight className="size-6 shrink-0 text-accent transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+                  </a>
+                </div>
                 <div className="mt-10 flex flex-wrap gap-3 lg:mt-auto lg:pt-12">
                   <a href={`mailto:${links.email}`} className={button.primary}>
                     <LuMail className="size-4" /> Send an email

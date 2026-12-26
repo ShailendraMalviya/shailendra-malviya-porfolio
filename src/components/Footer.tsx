@@ -52,9 +52,11 @@ export function Footer() {
         </div>
       </div>
 
+      {/* Geist is a variable font with overlapping contours: the background-coloured fill, painted over the
+          stroke, hides the seams a transparent fill would show inside letters like h, n and r. */}
       <p
         aria-hidden="true"
-        className="pointer-events-none -mb-[0.22em] text-center text-[19vw] leading-none font-semibold tracking-[-0.06em] text-transparent select-none fade-b [-webkit-text-stroke:1px_var(--line-strong)]"
+        className="pointer-events-none -mb-[0.1em] text-center text-[18vw] leading-none font-semibold tracking-[-0.03em] text-bg select-none fade-b [-webkit-text-stroke:2px_var(--line-strong)] [paint-order:stroke_fill]"
       >
         {profile.firstName}
       </p>
